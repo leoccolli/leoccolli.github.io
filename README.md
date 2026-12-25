@@ -3,7 +3,7 @@
 **Mechanical Engineering @ Cal Poly San Luis Obispo, Class of 2030**  
 Mechanisms and robotics · FRC 971 team captain 2025–26
 
-📧 [leoc.colli@gmail.com](mailto:leoc.colli@gmail.com) · 🔗 [linkedin.com/in/leocolli](https://www.linkedin.com/in/leocolli) · 🌐 [leoccolli.github.io](https://leoccolli.github.io)
+[leoc.colli@gmail.com](mailto:leoc.colli@gmail.com) · [linkedin.com/in/leocolli](https://www.linkedin.com/in/leocolli) · [leoccolli.github.io](https://leoccolli.github.io)
 
 **Tools:** SolidWorks · Fusion 360 · ANSYS Mechanical · 3D printing (Bambu P1S) · lathe / mill / waterjet · ODrive · STM32 (learning)
 
@@ -163,4 +163,4 @@ As subsystem lead, I led the design, assembly, and testing of the elevator, dele
 
 ---
 
-📧 [leoc.colli@gmail.com](mailto:leoc.colli@gmail.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/leocolli) · Cal Poly SLO '30
+[leoc.colli@gmail.com](mailto:leoc.colli@gmail.com) · [LinkedIn](https://www.linkedin.com/in/leocolli) · Cal Poly SLO '30
