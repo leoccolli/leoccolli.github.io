@@ -1,13 +1,9 @@
 # Leonardo Colli — Mechanical Engineering Portfolio
 
-**Mechanical Engineering @ Cal Poly San Luis Obispo, Class of 2030**
+**Mechanical Engineering @ Cal Poly San Luis Obispo, Class of 2030**  
 Mechanisms and robotics · FRC 971 team captain 2025–26
 
 📧 [leoc.colli@gmail.com](mailto:leoc.colli@gmail.com) · 🔗 [linkedin.com/in/leocolli](https://www.linkedin.com/in/leocolli) · 🌐 [leoccolli.github.io](https://leoccolli.github.io)
-
-| 36.3 in-lb | ~2x | 24% | 70 in |
-|:---:|:---:|:---:|:---:|
-| measured actuator torque (80% of ideal) | indexer throughput (6–7 → 13–14 balls/s) | lighter Baja gearbox tab flanges | elevator travel |
 
 **Tools:** SolidWorks · Fusion 360 · ANSYS Mechanical · 3D printing (Bambu P1S) · lathe / mill / waterjet · ODrive · STM32 (learning)
 
