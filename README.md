@@ -25,7 +25,7 @@ Mechanisms and robotics · FRC 971 team captain 2025–26
 - **Measured 36.3 in-lb of torque, 80% of ideal**
 
 <p>
-  <img src="images/rev1-torque-test.jpg" width="45%" alt="6 in test arm pressing against scale">
+  <img src="images/rev1-scale-test.jpg" width="45%" alt="6 in test arm pressing against scale">
   <img src="images/rev1-odrive-s1.jpg" width="45%" alt="ODrive S1 and D5312s mounted on actuator">
 </p>
 
@@ -126,9 +126,9 @@ As subsystem lead, I led the design, assembly, and testing of the indexer, deleg
 ▶️ [Watch the indexer run](https://drive.google.com/file/d/1gB9_EkjKLUL0MGtQJRkNOZMe4kqYr0GB/view?usp=sharing)
 
 <p>
-  <img src="images/indexer-rev1.jpg" width="30%" alt="Indexer Rev 1">
+  <img src="images/indexer-rev1-spindexer.jpg" width="30%" alt="Indexer Rev 1">
   <img src="images/indexer-top-roller.jpg" width="30%" alt="Rev 1 top roller">
-  <img src="images/indexer-rev2-roller-floor.jpg" width="30%" alt="Indexer Rev 2 roller floor">
+  <img src="images/indexer-rev2-floor.jpg" width="30%" alt="Indexer Rev 2 roller floor">
 </p>
 
 *Left: Rev 1 double spindexer. Middle: added top roller. Right: Rev 2 roller floor.*
