@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Leonardo Colli — Mechanical Engineering Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      .x-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 16px;
+        align-items: start;
+        margin: 24px 0 0;
+      }
+      .x-gallery figure {
+        margin: 0;
+      }
+      .x-gallery img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: var(--r-l);
+        background: var(--fill-tertiary);
+      }
+      .x-gallery figcaption {
+        font: var(--type-caption);
+        color: var(--text-secondary);
+        margin-top: 8px;
+      }
+      .x-tools {
+        margin-top: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="hero-cycloidal-render.jpg" alt="CAD render of the Rev 1 3D-printed cycloidal actuator" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Mechanical Engineering Portfolio</p>
+            <h1>Leonardo Colli</h1>
+            <p class="hero__sub">Mechanical Engineering, Cal Poly San Luis Obispo, Class of 2030. Focus: mechanisms and robotics.</p>
+            <p class="hero__meta">FRC 971 team captain 2025–26 · Five hands-on projects, each with a measured result</p>
+          </div>
+          <aside class="callout" aria-label="Contact">
+            <p class="callout__head"><span class="hark-mark" data-size="16"></span> Get in touch</p>
+            <p class="callout__lead"><strong>Hiring for a robotics or mechanical internship?</strong> I'd love to talk.</p>
+            <div class="links">
+              <a class="btn" href="mailto:leoc.colli@gmail.com">leoc.colli@gmail.com</a>
+              <a class="btn" href="https://www.linkedin.com/in/leocolli" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </aside>
+          <p class="hero__credit">Rev 1 cycloidal actuator, SolidWorks render</p>
+        </section>
+
+        <section class="stats">
+          <div class="stat"><span class="stat__fig">36.3 in-lb</span><span class="stat__label">Measured actuator torque, 80% of ideal</span></div>
+          <div class="stat"><span class="stat__fig">~2x</span><span class="stat__label">Indexer throughput, 6–7 → 13–14 balls/s</span></div>
+          <div class="stat"><span class="stat__fig">24%</span><span class="stat__label">Lighter Baja gearbox tab side flanges</span></div>
+          <div class="stat"><span class="stat__fig">70 in</span><span class="stat__label">Elevator travel</span></div>
+        </section>
+        <p class="fineprint x-tools">Tools: SolidWorks · Fusion 360 · ANSYS Mechanical · 3D printing (Bambu P1S) · lathe, mill, waterjet · ODrive · STM32 (learning)</p>
+
+        <section class="section" id="actuator" data-nav="Actuator">
+          <div class="head">
+            <p class="head__eyebrow">Project 1 · Personal</p>
+            <h2>Cycloidal Actuator (Rev 1): 36.3 in-lb measured, 80% of ideal.</h2>
+            <p class="head__sub">A 3D-printed 10:1 cycloidal actuator built to accelerate a 2 lb payload on a 6 in arm at 1440°/s².</p>
+          </div>
+          <div class="cards">
+            <div>
+              <h3>What I designed</h3>
+              <ul>
+                <li>Designed in SolidWorks</li>
+                <li>11 bearing-based outer rollers to cut sliding friction between the cycloidal disks and housing</li>
+                <li>Multi-piece eccentric shaft riding on the D5312s D-shaft, joined with press-fit dowel pins</li>
+                <li>ODrive S1 driver and D5312s motor built into the housing; the S1's onboard encoder runs position control</li>
+              </ul>
+            </div>
+            <div>
+              <h3>How I tested it</h3>
+              <p>Clamped to a table, run at set input torques (from input current), with a 6 in arm pressing on a scale to measure force.</p>
+            </div>
+            <div>
+              <h3>Result</h3>
+              <p class="quote">36.3 in-lb of output torque, 80% of ideal.</p>
+            </div>
+          </div>
+          <div class="x-gallery">
+            <figure><img src="rev1-torque-test.jpg" alt="6 in test arm pressing against a scale" loading="lazy" /><figcaption>6 in test arm pressing against scale</figcaption></figure>
+            <figure><img src="rev1-odrive-s1.jpg" alt="ODrive S1 and D5312s motor mounted on the actuator" loading="lazy" /><figcaption>ODrive S1 and D5312s mounted on actuator</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="section" id="rev2" data-nav="Rev 2">
+          <div class="head">
+            <p class="head__eyebrow">Project 1, continued · <span class="chip">In progress</span></p>
+            <h2>Cycloidal Actuator Rev 2: a smaller, lighter gearbox for a multi-joint arm.</h2>
+            <p class="head__sub">Next: driving it from an STM32 over CAN with my own PID position loop.</p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th scope="col">Change</th><th scope="col">Rev 1</th><th scope="col">Rev 2</th><th scope="col">Why</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Housing diameter</th><td class="num">5.4 in</td><td class="num">3.4 in</td><td class="muted">Fits a multi-joint arm</td></tr>
+                <tr><th scope="row">Outer pins</th><td>Bearing rollers</td><td>Smaller steel dowel pins</td><td class="muted">Rolling → sliding friction, worth it for packaging</td></tr>
+                <tr class="is-highlight"><th scope="row">Pressure angle</th><td class="num">67.75–72°</td><td class="num">58.5–65.5°</td><td class="muted">More disk eccentricity, smaller outer pins</td></tr>
+                <tr><th scope="row">Cooling</th><td>—</td><td>Aluminum heat-spreader plate</td><td class="muted">Motor can take more current</td></tr>
+                <tr><th scope="row">Hardware</th><td>—</td><td>Metric bolts and bearings</td><td class="muted">Lower cost</td></tr>
+                <tr><th scope="row">Disks</th><td>—</td><td>Considering Delrin</td><td class="muted">Lower sliding friction</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fineprint">Pressure angle is the angle between the normal force and the velocity vector where the disk contacts the pins. Lower angle means higher efficiency.</p>
+          <div class="x-gallery">
+            <figure><img src="rev2-section-cad.jpg" alt="Rev 2 actuator section-view CAD" loading="lazy" /><figcaption>Rev 2 section view</figcaption></figure>
+            <figure><img src="rev2-housing-cad.jpg" alt="Rev 2 actuator housing CAD" loading="lazy" /><figcaption>Rev 2 housing</figcaption></figure>
+          </div>
+          <figure class="band">
+            <img src="pressure-angle-graphs.jpg" alt="Pressure angle graphs, Rev 1 on top and Rev 2 below" loading="lazy" />
+            <figcaption>Pressure angle, Rev 1 (top) vs Rev 2 (bottom)</figcaption>
+          </figure>
+        </section>
+
+        <section class="section" id="keys" data-nav="Key shear">
+          <div class="head">
+            <p class="head__eyebrow">Project 2 · Cal Poly Racing Baja SAE, Powertrain</p>
+            <h2>Key Shear Testing: the gearbox keys were ~3x stronger than designed for.</h2>
+            <p class="head__sub">Goal: find the ultimate shear stress of the steel keys used in the gearbox.</p>
+          </div>
+          <div class="cards">
+            <div>
+              <h3>What I built</h3>
+              <ul>
+                <li>Adaptor between a torque meter and the key, modeled in Fusion and made on the lathe, mill and waterjet</li>
+                <li>Keyed shaft welded to a plate, clamped to resist torque</li>
+                <li>Recorded peak torque when the key sheared</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Result</h3>
+              <p class="quote">Measured ~3x the assumed 30 ksi.</p>
+              <p>I derived a function relating key length to ultimate shear stress. The design had assumed 30 ksi, the low end for carbon steel.</p>
+            </div>
+            <div>
+              <h3>Takeaway</h3>
+              <ul>
+                <li>Source keys with a more accurate shear rating</li>
+                <li>Design so the key fails first, for repairability</li>
+              </ul>
+            </div>
+          </div>
+          <div class="x-gallery">
+            <figure><img src="key-shear-rig.jpg" alt="Key shear test rig with torque meter" loading="lazy" /><figcaption>Test rig with torque meter</figcaption></figure>
+            <figure><img src="sheared-keys.jpg" alt="Steel keys after shearing" loading="lazy" /><figcaption>Sheared keys</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="section" id="tabs" data-nav="Tabs">
+          <div class="head">
+            <p class="head__eyebrow">Project 3 · Cal Poly Racing Baja SAE, Powertrain</p>
+            <h2>Tab Optimization: side flanges 24% lighter, from 0.2 lb to 0.152 lb.</h2>
+            <p class="head__sub">Goal: cut weight from the tabs mounting the F90 gearbox to the chassis.</p>
+          </div>
+          <div class="cards">
+            <div>
+              <h3>Analysis</h3>
+              <ul>
+                <li>Modeled tabs and chassis welds in Fusion</li>
+                <li>Static structural FEA in ANSYS Mechanical: bolt pretension, bevel-gear contact moments from 2,400 in-lb max output torque, tubes fixed</li>
+                <li>Sanity-checked against last year's setup</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Result</h3>
+              <p class="quote">0.2 lb → 0.152 lb.</p>
+              <p>FEA showed the wide side flanges carried little stress, so I switched them to 0.040 in steel.</p>
+            </div>
+          </div>
+          <div class="x-gallery">
+            <figure><img src="tab-fea.jpg" alt="ANSYS FEA stress plot of the gearbox tab" loading="lazy" /><figcaption>ANSYS stress plot of the tab</figcaption></figure>
+            <figure><img src="tab-cad.jpg" alt="Gearbox tab and chassis CAD" loading="lazy" /><figcaption>Tab and chassis CAD</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="section" id="indexer" data-nav="Indexer">
+          <div class="head">
+            <p class="head__eyebrow">Project 4 · FRC 971 Spartan Robotics 2026 · Subsystem lead</p>
+            <h2>Indexer: doubled throughput to 13–14 balls/s in a two-week redesign.</h2>
+            <p class="head__sub">Goal: maximize ball throughput from hopper to both shooters while minimizing jams and keeping storage. I led design, assembly and testing, delegating as needed.</p>
+          </div>
+          <figure class="band">
+            <img src="frc971-2026-robot.jpg" alt="FRC 971 2026 competition robot" loading="lazy" />
+            <figcaption>FRC 971 2026 robot. The team ranked top 2% worldwide by points per match.</figcaption>
+          </figure>
+          <div class="steps">
+            <article class="step">
+              <figure class="step__figure">
+                <img src="indexer-rev1.jpg" alt="Indexer Rev 1 with columns of mecanum wheels" loading="lazy" />
+                <figcaption>Indexer Rev 1</figcaption>
+              </figure>
+              <div class="step__intro"><p class="step__num">01</p><p class="step__eyebrow">Rev 1</p></div>
+              <div>
+                <h3>“Double Spindexer”</h3>
+                <ul class="step__pills"><li><b>6–7</b> balls/s</li></ul>
+                <ul>
+                  <li>Two counter-rotating columns of mecanum wheels</li>
+                  <li>Mirrored left/right assemblies to simplify manufacturing</li>
+                  <li>Jammed as balls bridged; added a top roller</li>
+                </ul>
+              </div>
+            </article>
+            <article class="step">
+              <figure class="step__figure">
+                <img src="indexer-rev2-roller-floor.jpg" alt="Indexer Rev 2 roller floor" loading="lazy" />
+                <figcaption>Indexer Rev 2 roller floor</figcaption>
+              </figure>
+              <div class="step__intro"><p class="step__num">02</p><p class="step__eyebrow">Rev 2 · 2 weeks</p></div>
+              <div>
+                <h3>“Roller Floor”</h3>
+                <ul class="step__pills"><li><b>13–14</b> balls/s</li><li><b>2x</b> Rev 1</li></ul>
+                <ul>
+                  <li>Columns moved closer together</li>
+                  <li>Floor replaced with 1.25 in × 0.030 in wall 6061 rollers on stub axles, with grip tape</li>
+                  <li>Floor held by 2 bolts for electronics access</li>
+                </ul>
+                <div class="links"><a class="btn" href="https://drive.google.com/file/d/1gB9_EkjKLUL0MGtQJRkNOZMe4kqYr0GB/view?usp=sharing" target="_blank" rel="noopener">Watch the indexer run</a></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="elevator" data-nav="Elevator">
+          <div class="head">
+            <p class="head__eyebrow">Project 5 · FRC 971 Spartan Robotics 2025 · Subsystem lead</p>
+            <h2>Elevator: 70 in of travel, stiffened to score fast at full extension.</h2>
+            <p class="head__sub">Goal: raise the arm 70 in to score quickly while maximizing stiffness. The team reached division finals at the World Championship.</p>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <div class="step__intro"><p class="step__num">01</p><p class="step__eyebrow">Rev 1</p></div>
+              <div>
+                <h3>Cascade elevator</h3>
+                <ul class="step__pills"><li><b>2</b> Kraken X60s</li><li><b>7.75:1</b></li></ul>
+                <ul>
+                  <li>Cascade rigging with #35 chain and rope (switched from #25 after the chain skipped)</li>
+                  <li>Diagonal tie-rod side supports for stiffness at full extension</li>
+                  <li>Flanged 1/16 in 5052 aluminum gusset base</li>
+                  <li>IGUS cable carrier to the carriage</li>
+                </ul>
+              </div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">02</p><p class="step__eyebrow">Rev 2</p></div>
+              <div>
+                <h3>Stiffened frame</h3>
+                <p>Rev 1 wobbled at full extension and slowed scoring, so I:</p>
+                <ul>
+                  <li>Reinforced the top brace with 3/16 in 6061 plate</li>
+                  <li>Added back-side stiffeners</li>
+                  <li>Added C-clamps to keep it square</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+          <div class="x-gallery">
+            <figure><img src="elevator-cad.jpg" alt="Elevator CAD" loading="lazy" /><figcaption>Elevator CAD</figcaption></figure>
+            <figure><img src="elevator-full-extension.jpg" alt="Initial elevator assembly at full extension" loading="lazy" /><figcaption>Initial assembly at full extension</figcaption></figure>
+            <figure><img src="frc971-2025-robot.jpg" alt="FRC 971 2025 competition robot" loading="lazy" /><figcaption>FRC 971 2025 robot</figcaption></figure>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>Leonardo Colli · <a class="link" href="mailto:leoc.colli@gmail.com">leoc.colli@gmail.com</a> · <a class="link" href="https://www.linkedin.com/in/leocolli" target="_blank" rel="noopener">linkedin.com/in/leocolli</a> · Cal Poly SLO '30</p>
+        <nav aria-label="Back to sections" data-auto></nav>
+        <a class="badge" href="https://hark.com/" target="_blank" rel="noopener"><span class="hark-mark"></span><span>built by hark</span></a>
+      </footer>
+    </div>
+    <script src="hark.js"></script>
+  </body>
+</html>
