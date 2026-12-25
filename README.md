@@ -35,6 +35,8 @@ Mechanisms and robotics · FRC 971 team captain 2025–26
 
 *Left: 6 in test arm pressing against scale. Right: ODrive S1 and D5312s mounted on the actuator.*
 
+![Rev 1 section view CAD](images/rev1-section-cad.jpg)
+
 ### Rev 2 — in progress
 
 **Goal:** a smaller, lighter gearbox suited to a multi-joint robot arm.
@@ -53,10 +55,7 @@ Mechanisms and robotics · FRC 971 team captain 2025–26
 - Increased disk eccentricity and decreased outer-pin diameter to lower it
 - **67.75°–72° → 58.5°–65.5°**
 
-<p>
-  <img src="images/rev2-section-cad.jpg" width="45%" alt="Rev 2 section view">
-  <img src="images/rev2-housing-cad.jpg" width="45%" alt="Rev 2 housing">
-</p>
+![Rev 2 housing CAD](images/rev2-housing-cad.jpg)
 
 ![Pressure angle, Rev 1 (top) vs Rev 2 (bottom)](images/pressure-angle-graphs.jpg)
 *Pressure angle, Rev 1 (top) vs Rev 2 (bottom).*
@@ -131,9 +130,12 @@ As subsystem lead, I led the design, assembly, and testing of the indexer, deleg
 ▶️ [Watch the indexer run](https://drive.google.com/file/d/1gB9_EkjKLUL0MGtQJRkNOZMe4kqYr0GB/view?usp=sharing)
 
 <p>
-  <img src="images/indexer-rev1.jpg" width="45%" alt="Indexer Rev 1">
-  <img src="images/indexer-rev2-roller-floor.jpg" width="45%" alt="Indexer Rev 2 roller floor">
+  <img src="images/indexer-rev1.jpg" width="30%" alt="Indexer Rev 1">
+  <img src="images/indexer-top-roller.jpg" width="30%" alt="Rev 1 top roller">
+  <img src="images/indexer-rev2-roller-floor.jpg" width="30%" alt="Indexer Rev 2 roller floor">
 </p>
+
+*Left: Rev 1 double spindexer. Middle: added top roller. Right: Rev 2 roller floor.*
 
 ---
 
@@ -157,9 +159,11 @@ As subsystem lead, I led the design, assembly, and testing of the elevator, dele
 
 <p>
   <img src="images/elevator-cad.jpg" width="30%" alt="Elevator CAD">
+  <img src="images/elevator-tie-rod-support.jpg" width="30%" alt="Diagonal tie-rod support">
   <img src="images/elevator-full-extension.jpg" width="30%" alt="Initial assembly at full extension">
-  <img src="images/frc971-2025-robot.jpg" width="30%" alt="FRC 971 2025 robot">
 </p>
+
+*Left: elevator CAD. Middle: diagonal tie-rod support. Right: initial assembly at full extension.*
 
 ---
 
